@@ -1,8 +1,124 @@
 {
   "schema": 1,
   "site": "Weekly Market Brief",
-  "updated": "2026-11-22T22:15:00+07:00",
+  "updated": "2026-11-29T18:30:00+07:00",
   "reports": [
+    {
+      "id": "2026-11-29",
+      "generated": "2026-11-29",
+      "coverageStart": "2026-11-23",
+      "coverageEnd": "2026-11-29",
+      "weekOfLabel": "Week of Nov 23–29, 2026",
+      "year": 2026,
+      "month": 11,
+      "title": "Weekly Market News — 11/29/2026",
+      "path": "reports/2026/weekly-market-news-11292026.md",
+      "brief": {
+        "headline": "The AI trade round-tripped. The S&P 500 rose 5.6% to 7,297.49 — its best week since April 2025 — reversing the prior week's 8.61% collapse, with the Nasdaq +6.7%, the SOX +9.3% and the Dow printing its first close above 50,000. One event supplied most of it: Nvidia's board reinstated Jensen Huang as CEO and the stock jumped 31.48%, its best day since 2003, adding ~$952bn of market value. But the week's most consequential news was macro — October core PCE at 3.3% y/y alongside a Q3 GDP revision to 4.3% locked a December Fed hike at ~99% odds. Three facts argue against calling this a recovery: high-yield credit suffered its largest single-week widening of 2026, the S&P is still −3.73% in November (worst since 2008) and 6.66% below its October record.",
+        "regime": {
+          "tone": "mixed",
+          "label": "Mechanical rebound into a hiking cycle",
+          "evidence": "All eleven sectors higher with 96% of S&P members advancing and VIX down ~34% to 23.81 — against HY OAS +25bp in its widest week of 2026, CCC at ~1,000bp, record bitcoin ETF outflows at \"Extreme Fear\" sentiment, and the dollar holding a 20-month high: equities re-risked, funding markets did not"
+        },
+        "stats": [
+          {
+            "label": "S&P 500",
+            "value": "7,297.49 (+5.6%)",
+            "dir": "up"
+          },
+          {
+            "label": "Nasdaq Comp",
+            "value": "24,129.50 (+6.7%)",
+            "dir": "up"
+          },
+          {
+            "label": "SOX",
+            "value": "9,186.71 (+9.3%)",
+            "dir": "up"
+          },
+          {
+            "label": "VIX",
+            "value": "23.81 (−34%)",
+            "dir": "down"
+          },
+          {
+            "label": "Gold",
+            "value": "$3,653.53 (+3.25%)",
+            "dir": "up"
+          },
+          {
+            "label": "HY OAS",
+            "value": "~370bp (+25bp)",
+            "dir": "up"
+          }
+        ],
+        "events": [
+          {
+            "rank": 1,
+            "title": "Core PCE 3.3%, Q3 GDP revised to 4.3%",
+            "score": 31.5,
+            "assets": "Rates·FX·Eq·Metals·Energy",
+            "reaction": "Dec hike odds to 99.2%; S&P −3.2% intraday to ~flat; gold to a 15-month low $3,445.89",
+            "detail": "The last PCE before the Dec 9 FOMC ran hot — headline 3.8% y/y, core 3.3% vs 3.2% expected, a third straight +0.3% month and the firmest core in three years. Released alongside it, Q3 GDP was revised to a 4.3% annual rate from 3.4%, the fastest in roughly three years, confirming a hiking cycle into an accelerating economy."
+          },
+          {
+            "rank": 2,
+            "title": "Huang reinstated as Nvidia CEO",
+            "score": 30.0,
+            "assets": "Eq·Credit·Crypto",
+            "reaction": "NVDA +31.48% Mon (best day since 2003), ~$952bn added; S&P +4.73%, Nasdaq +6.51%; +19.9% on the week",
+            "detail": "Nvidia's board unanimously restored Huang twelve days after he resigned over an extramarital affair, with Trump and Vance lobbying directors. It removed the leadership vacuum but resolved none of the legal overhang — the reported SEC disclosure probe and DOJ/SEC chip-smuggling investigations continue, and Huang testifies to the House Dec 1 and the Senate Dec 3."
+          },
+          {
+            "rank": 3,
+            "title": "High-yield credit's widest week of 2026",
+            "score": 21.0,
+            "assets": "Credit·Eq",
+            "reaction": "HY OAS ~367–372bp (+25bp wk); CCC ~1,000bp, +500bp from 2026 lows; HY funds −$2.31bn; IG only +11bp",
+            "detail": "Credit refused to confirm the equity rebound, posting its largest single-week widening of the year. The dispersion is the signal: BB/B resilience is masking a 500bp CCC repricing inside headline benchmarks, per the Bank of England's November FSR, and AI capex is debt-financed."
+          },
+          {
+            "rank": 4,
+            "title": "Saudi refinery and Hormuz tanker attacks",
+            "score": 17.5,
+            "assets": "Energy·Eq",
+            "reaction": "Brent (Jan) $95.44, +3.1% wk — first weekly gain of November; WTI $83.08, a fourth straight weekly loss",
+            "detail": "Four Gulf supply incidents in one week: Houthi claims against Rabigh and Ras Tanura, a projectile strike on Aramco's Jazan refinery that killed a worker, and an explosion near a tanker 93km west of Dubai. Hormuz throughput ran at 9.25 mb/d; the ~$12 Brent–WTI spread is a chokepoint premium, not a demand upgrade."
+          },
+          {
+            "rank": 5,
+            "title": "Metals snap back from a 15-month low",
+            "score": 7.88,
+            "assets": "Metals·FX",
+            "reaction": "Gold $3,653.53 (+3.25% wk), silver $43.75 (+6.30% wk); copper ~$5.53/lb but −16.85% on the month",
+            "detail": "Gold bottomed at $3,445.89 on Wednesday's PCE print — its weakest since August 2025 — then reversed to a first weekly gain in three. It rose alongside a dollar at a 20-month high, so the driver was Chinese physical demand and short covering rather than a real-rate trade."
+          }
+        ],
+        "catalysts": [
+          "Huang testifies · House Mon Dec 1, Senate Thu Dec 3",
+          "November payrolls · Fri Dec 4 (last labour read before the FOMC)",
+          "FOMC · Dec 9 (~99.2% priced for 25bp to 4.00–4.25%; second hike by Jan 27 ~60%)",
+          "Broadcom Dec 9 · next genuine AI demand read; November CPI Dec 10; BOJ Dec 17–18 (~79% for 25bp)"
+        ],
+        "risks": [
+          {
+            "label": "CCC credit tips into a funding event",
+            "prob": "35%",
+            "impact": "Severe"
+          },
+          {
+            "label": "A 50bp December hike returns to the table",
+            "prob": "20%",
+            "impact": "Severe"
+          },
+          {
+            "label": "Huang's testimony reopens the disclosure question",
+            "prob": "30%",
+            "impact": "Major"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-11-22",
       "generated": "2026-11-22",

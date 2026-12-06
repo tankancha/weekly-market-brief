@@ -1,8 +1,124 @@
 {
   "schema": 1,
   "site": "Weekly Market Brief",
-  "updated": "2026-11-29T18:30:00+07:00",
+  "updated": "2026-12-06T18:30:00+07:00",
   "reports": [
+    {
+      "id": "2026-12-06",
+      "generated": "2026-12-06",
+      "coverageStart": "2026-11-30",
+      "coverageEnd": "2026-12-06",
+      "weekOfLabel": "Week of Nov 30 – Dec 6, 2026",
+      "year": 2026,
+      "month": 12,
+      "title": "Weekly Market News — 12/06/2026",
+      "path": "reports/2026/weekly-market-news-12062026.md",
+      "brief": {
+        "headline": "The indices went nowhere while the composition of the market changed completely. The S&P 500 closed at 7,297.07 — down 0.42 points (−0.01%) — flat to the decimal, after a −1.47% Friday erased four sessions of gains. Two credibility shocks landed in 48 hours: a WSJ report that OpenAI's annualised revenue had stalled at ~$50bn, ~20% below its own Q4 target (NVDA −7.81%, Oracle −9.44%, AMD −8.01%, SOX −6.40%), and an NSA post-quantum encryption advisory that collapsed bitcoin 26.6% over seven days while lifting cyber names 13–14% in one session. November payrolls contracted 6,000 against ~+90k consensus with 78,000 of downward revisions — yet the Dec 9 hike stayed ~92.6% priced and the 10-year still rose 7bp to 5.002%. Three facts argue against calling this a de-risking: advancers outnumbered decliners on Friday's −1.47% session, high-yield spreads tightened ~20bp to 348bp, and Industrials (+3.09%) and Energy (+1.99%) led. This was rotation out of AI, not flight from risk.",
+        "regime": {
+          "tone": "mixed",
+          "label": "Rotation, not de-risking",
+          "evidence": "Advancers outnumbered decliners on Friday's −1.47% S&P session, HY OAS tightened ~20bp to 348bp reversing the prior week's widest-of-2026 move, and the SOX still closed +1.91% on the week — against bitcoin −26.6%, the dollar's sixth straight weekly gain to a 21-month high and the 10Y above 5%: equity breadth and credit improved while leverage and long-duration speculation were punished"
+        },
+        "stats": [
+          {
+            "label": "S&P 500",
+            "value": "7,297.07 (−0.01%)",
+            "dir": "flat"
+          },
+          {
+            "label": "Nasdaq Comp",
+            "value": "24,186.78 (+0.24%)",
+            "dir": "up"
+          },
+          {
+            "label": "NVDA",
+            "value": "$138.81 (−8.5%)",
+            "dir": "down"
+          },
+          {
+            "label": "Bitcoin",
+            "value": "~$43,700 (−26.6% 7d)",
+            "dir": "down"
+          },
+          {
+            "label": "Gold",
+            "value": "~$3,795 (+3.9%)",
+            "dir": "up"
+          },
+          {
+            "label": "10Y UST",
+            "value": "5.002% (+7bp)",
+            "dir": "up"
+          }
+        ],
+        "events": [
+          {
+            "rank": 1,
+            "title": "OpenAI's revenue stalls at ~$50bn, ~20% below target",
+            "score": 45.0,
+            "assets": "Eq·Semis·Global Eq",
+            "reaction": "NVDA −7.81% to $138.81, Oracle −9.44%, AMD −8.01%; SOX −6.40%, Nasdaq −2.37%, S&P −1.47%; VIX +17.4% to ~21.7",
+            "detail": "The WSJ reported OpenAI ended November at roughly $50bn in annualised revenue, about 20% below its internal Q4 target, with growth flat since the end of Q3 and a sluggish GPT-6.2 launch as the cause. It is the first hard datapoint that the demand curve underwriting the AI capex chain has flattened — and a press report about a private customer moved the Nasdaq more than a Nvidia earnings miss would."
+          },
+          {
+            "rank": 2,
+            "title": "November payrolls contract by 6,000",
+            "score": 31.5,
+            "assets": "Rates·FX·Metals·Eq",
+            "reaction": "10Y −7.4bp to 5.002%; Dec 9 hike held at 92.6% but 50bp bets erased and 2027 cut from three hikes to two; gold +3.9% on the week",
+            "detail": "Payrolls fell 6,000 against ~+90k consensus — the cycle's first contraction — with prior months revised down 78,000 for a net −84,000. Unemployment nonetheless fell to 4.0% on a 178,000 labour-force exit and wages slowed to +0.2% m/m, letting the Committee read a weak headline as labour-supply contraction rather than demand destruction. The Fed is now hiking into a contracting labour market."
+          },
+          {
+            "rank": 3,
+            "title": "NSA post-quantum advisory breaks crypto, bids cybersecurity",
+            "score": 30.0,
+            "assets": "Crypto·Eq·FX",
+            "reaction": "BTC −26.6% over 7d to ~$43,700, $3.87–8.3bn of liquidations, ~$200bn of market cap; Zscaler +14.37%, Palo Alto +14.18%, CrowdStrike +13.51%",
+            "detail": "An NSA advisory urged immediate migration to post-quantum encryption, warning AI and quantum advances could undermine the cryptography protecting banking and digital assets. The underlying research identified no immediate real-world threat — the news was largely known, the positioning was not. One advisory simultaneously produced a severe repricing in one asset class and a 14% melt-up in another."
+          },
+          {
+            "rank": 4,
+            "title": "Nvidia misses its 10-Q, discloses ICFR material weaknesses",
+            "score": 21.0,
+            "assets": "Eq·Credit",
+            "reaction": "NVDA −8.5% on the week; the material-weakness disclosure landed after Friday's close and is not yet in the price",
+            "detail": "After Friday's close Nvidia confirmed it could not timely file its 10-Q and disclosed material weaknesses in internal control over financial reporting, stating that both its own prior ICFR conclusion and PwC's opinion on those controls should no longer be relied upon. Earlier in the week Huang sat ~12 hours before House committees and conceded at a public Senate Banking hearing that he now believes Nvidia chips have been smuggled into China."
+          },
+          {
+            "rank": 5,
+            "title": "IRGC mines strike tankers in Hormuz and the oil bid fails",
+            "score": 10.5,
+            "assets": "Energy·Eq·FX",
+            "reaction": "Brent +4.81% to $94.79 Dec 1, then back below $92 (Feb $91.63); ~$5 weekly loss; Energy equities still +1.99%",
+            "detail": "The IRGC said three tankers struck mines in the Strait of Hormuz, a claim Reuters could not verify, and the strait reportedly remains closed to normal commercial passage. The framework puts such escalation at +5–15% for crude immediately; the actual bid lasted one session before a fourth straight US inventory build and soft Chinese demand erased it entirely."
+          }
+        ],
+        "catalysts": [
+          "FOMC · Dec 9 (25bp to 4.00–4.25% at ~92.6%, with an SEP — the 2027 dot is the whole event)",
+          "November CPI · Dec 10 (first inflation read after a negative payroll print)",
+          "Broadcom FQ4 · Dec 9, and Nvidia's delayed 10-Q due ~Dec 9",
+          "BOJ · Dec 17–18 (25bp to 1.50% near-certain; USD/JPY 161.13, yen at a four-month low)"
+        ],
+        "risks": [
+          {
+            "label": "Nvidia's 10-Q brings a restatement or wider non-reliance",
+            "prob": "30%",
+            "impact": "Severe"
+          },
+          {
+            "label": "The AI capex chain reprices on demand, not sentiment",
+            "prob": "40%",
+            "impact": "Severe"
+          },
+          {
+            "label": "A hawkish SEP collides with a contracting labour market",
+            "prob": "35%",
+            "impact": "Major"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-11-29",
       "generated": "2026-11-29",

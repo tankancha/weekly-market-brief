@@ -1,8 +1,124 @@
 {
   "schema": 1,
   "site": "Weekly Market Brief",
-  "updated": "2026-12-06T18:30:00+07:00",
+  "updated": "2026-12-13T18:45:00+07:00",
   "reports": [
+    {
+      "id": "2026-12-13",
+      "generated": "2026-12-13",
+      "coverageStart": "2026-12-07",
+      "coverageEnd": "2026-12-13",
+      "weekOfLabel": "Week of Dec 7–13, 2026",
+      "year": 2026,
+      "month": 12,
+      "title": "Weekly Market News — 12/13/2026",
+      "path": "reports/2026/weekly-market-news-12132026.md",
+      "brief": {
+        "headline": "Policy replaced narrative as the marginal price-setter. The Fed hiked 25bp to 4.00–4.25% on Dec 9 in a unanimous 12–0 vote, raised its 2027 median dot to 4.6% from 4.1%, and lifted its 2026 GDP forecast to 2.9% from 2.3% — this is a Fed hiking into strength, and Chair Warsh withdrew the equity backstop in so many words, saying he is \"not terribly focused\" on the stock market. November CPI then printed 3.7% headline / 2.9% core: in line, and therefore no relief. The S&P 500 fell −3.16% to 7,066.17, with Thursday Dec 10 alone delivering −2.91% on the worst breadth of the year — advancing stocks just 8.0% of volume. Two divergences define the week. The long end rallied while equities broke (10Y −13bp to 4.88%, 2s10s flattening to ~13bp), a bond market voting against the dot plot. And credit cracked where the AI buildout is funded: HY OAS widened ~25bp to 376bp and CCCs reached 1,139bp, the widest since 2020, as Nscale paused construction on Anthropic's 460MW Monarch campus pending ~$30bn of financing and Nvidia filed its first late 10-Q since 2006 disclosing material control weaknesses. Only oil's −7.16% collapse — on Netanyahu's ouster and a nonbinding House war-powers vote — kept Friday from breaking too.",
+        "regime": {
+          "tone": "risk-off",
+          "label": "De-risking, not rotation",
+          "evidence": "Equal-weight S&P −3.58% versus SPY −3.13% means the average stock did worse than the index; advancing stocks were 8.0% of volume on Dec 10; Russell 2000 −4.57%; VIX 21.7→23.25 with a 26.23 peak; HY OAS +25bp to 376bp with CCC at a post-2020 wide; a seventh straight weekly dollar gain to a 21-month high; SPY 4.09% below its 200-day. Ten of eleven sectors fell — Communication Services (+2.73%) was the only gainer and purely on META +9.85% — and defensives offered no shelter, identifying a discount-rate event rather than a growth rotation. December's first eight sessions were the worst start to a month since 1980."
+        },
+        "stats": [
+          {
+            "label": "S&P 500",
+            "value": "7,066.17 (−3.16%)",
+            "dir": "down"
+          },
+          {
+            "label": "Nasdaq Comp",
+            "value": "23,587.96 (−2.48%)",
+            "dir": "down"
+          },
+          {
+            "label": "Russell 2000",
+            "value": "2,646.16 (−4.57%)",
+            "dir": "down"
+          },
+          {
+            "label": "Fed funds",
+            "value": "4.00–4.25% (+25bp)",
+            "dir": "up"
+          },
+          {
+            "label": "10Y UST",
+            "value": "4.88% (−13bp)",
+            "dir": "down"
+          },
+          {
+            "label": "HY OAS",
+            "value": "376bp (+25bp)",
+            "dir": "up"
+          }
+        ],
+        "events": [
+          {
+            "rank": 1,
+            "title": "FOMC hikes to 4.00–4.25%; 2027 dot to 4.6%, GDP revised up",
+            "score": 45.0,
+            "assets": "Eq·Rates·FX·Credit",
+            "reaction": "Dec 9 closed flat (S&P 7,258.07, +0.01%) after a −1.4% swing; S&P −3.16% on the week; 10Y −13bp to 4.88%, 2s10s to ~13bp; DXY to a 21-month high above 105.70",
+            "detail": "The Committee raised the target range 25bp in a unanimous 12–0 vote — its first unanimous decision since September 16 — and the projections did the damage: the 2027 median rose to 4.6% from 4.1%, signaling two more hikes, with CNBC reporting the Committee one vote short of a third. The SEP raised 2026 GDP to 2.9% from 2.3% while holding core PCE at 3.3%, so this is a Fed hiking into strength, and Warsh removed the equity backstop explicitly."
+          },
+          {
+            "rank": 2,
+            "title": "November CPI 3.7% / core 2.9% — in line, no Fed put",
+            "score": 37.5,
+            "assets": "Eq·Rates·FX",
+            "reaction": "S&P −2.91% to ~7,047, Dow −1,594.96 (−3.14%); advancing stocks 8.0% of volume, all 11 sectors red; Jan hike ~80% priced",
+            "detail": "Headline CPI rose 3.7% y/y and −0.1% m/m on energy, while core firmed to 2.9% from 2.6% — both essentially in line. The significance was the absence of a surprise fewer than 24 hours after a hawkish hike, and the selloff is best read as positioning rather than data: the same morning brought initial claims of 193,000 and a jump in UMich sentiment to a 10-month high of 55.7."
+          },
+          {
+            "rank": 3,
+            "title": "AI financing stress: Nscale's pause and Nvidia's late 10-Q",
+            "score": 30.0,
+            "assets": "Semis·Eq·Credit",
+            "reaction": "NVDA −8.13% on the week (Thu −5.46% to $125.57), AMD −6.84%, SOX −2.08%; HY OAS 351→376bp, CCC 1,139bp — widest since 2020",
+            "detail": "Nvidia-backed Nscale paused construction Dec 9 at its West Virginia Monarch campus — the site anchoring a reported $45bn, 460MW, six-year Anthropic lease — while seeking ~$30bn of financing now expected to close in Q1 2027, with Anthropic holding an exit clause. The same day Nvidia filed its first late 10-Q since 2006, disclosing material control weaknesses, that management \"failed to set an appropriate tone at the top,\" and that PwC's prior opinion should no longer be relied upon."
+          },
+          {
+            "rank": 4,
+            "title": "Netanyahu ousted and a House war-powers vote collapse the oil premium",
+            "score": 25.0,
+            "assets": "Energy·Cmdty·Eq",
+            "reaction": "WTI −7.16% to $77.20 (Fri alone −5.75%), Brent −7.49% to $84.77 — lowest since August; Energy worst sector at −6.50%; natural gas +10.80%",
+            "detail": "The Knesset approved a minority Israeli government under former IDF chief Gadi Eisenkot 58–50, ousting Netanyahu, and the House then voted 213–208 for a resolution curbing military action against Iran. Markets priced the possibility of peace, not peace: the measure is nonbinding, no ceasefire exists, nuclear talks are stalled and the blockade of Bandar Abbas stands — so the move is reversible on a single headline."
+          },
+          {
+            "rank": 5,
+            "title": "Broadcom beats and raises; Adobe guides down",
+            "score": 13.1,
+            "assets": "Semis·Software",
+            "reaction": "AVGO +10.60% on the week (~+9% Friday) with MU +7%, the main contributors to Friday's stabilization; ADBE −5.4%; SOX still −2.08% on the week",
+            "detail": "Broadcom posted FQ4 EPS of $3.91 on $35.4bn revenue with AI semiconductor sales of $22.3bn (+245% y/y), guided Q1 AI revenue to $26bn, raised its FY27 AI target to $125bn from $115bn and authorized a $20bn buyback. Adobe beat on the quarter but guided FY27 revenue to $27.90–28.10bn against $29.05bn consensus — splitting the AI trade along the merchant-silicon / application-software seam."
+          }
+        ],
+        "catalysts": [
+          "Oracle Q2 earnings · Mon Dec 14 after close (~16.8% implied move; stock −50.7% YTD)",
+          "ECB and BoE decisions · Dec 17 (ECB consensus +25bp to 2.75%)",
+          "BoJ · Dec 18 (all 70 Reuters-polled economists expect +25bp to 1.50%)",
+          "US PPI and retail sales · week of Dec 14; January FOMC ~80% priced for a third hike"
+        ],
+        "risks": [
+          {
+            "label": "AI project finance fails to clear — Nscale slips, Anthropic exits, credit contaminates hyperscaler capex",
+            "prob": "35%",
+            "impact": "Severe"
+          },
+          {
+            "label": "January hike plus a hot December CPI reverses the 10Y's 13bp rally",
+            "prob": "30%",
+            "impact": "Major"
+          },
+          {
+            "label": "Iran risk premium re-establishes — talks stalled, blockade intact, House vote nonbinding",
+            "prob": "25%",
+            "impact": "Major"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-06",
       "generated": "2026-12-06",

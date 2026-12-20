@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "Weekly Market Brief",
-  "updated": "2026-12-20T18:15:00+07:00",
+  "updated": "2026-12-20T18:40:00+07:00",
   "reports": [
     {
       "id": "2026-12-20",
@@ -14,11 +14,11 @@
       "title": "Weekly Market News — 12/20/2026",
       "path": "reports/2026/weekly-market-news-12202026.md",
       "brief": {
-        "headline": "A correction that completed and then round-tripped. The S&P 500 fell to 6,893.46 on Tuesday Dec 15 — its lowest close since April 13 and −11.8% from the Oct 6 record of 7,818.93 — then rallied +5.9% in three sessions to close Friday at 7,301.33, +3.33% on the week, its best three-day run since April 2025. Two specific tail risks were removed, not the macro. Commerce Secretary Lutnick's Senate testimony produced no new China chip curbs and no charges against Jensen Huang, sending NVDA +10–12% and the SOX +11.2% on the week, its best since April; Oracle, reporting Dec 14, detailed how customers and suppliers would co-fund its AI buildout and rose ~22–24%, answering the project-finance question that had pushed high-yield spreads to 391bp, the widest since April 2025. Nothing on the policy side improved: November core PPI ran hot at +0.4% m/m against +0.2% consensus, lifting January hike odds to roughly 79–85%, the 10-year rose +10bp to 4.98%, and the dollar logged an eighth consecutive weekly gain to 106.45. Breadth never confirmed — the share of S&P members above their 200-day average fell to 50.10% from 53.31% while SPY closed 1.15% below its own 200-day. Oil reversed almost all of the prior week's collapse, WTI +5.25% to $81.25 on at least eight tankers struck near Hormuz in 24 hours, yet gold fell 2.0%.",
+        "headline": "A correction that completed and then round-tripped. The S&P 500 closed 6,893.46 on Tuesday Dec 15 — its lowest since April 13 and −11.84% from the Oct 6 record, with the Dow and Nasdaq having surrendered their entire 2026 gain — then rallied +5.9% in three sessions to 7,301.33, +3.33% on the week, the best three-day run since April 2025. Two specific tails were removed, not the macro. Commerce Secretary Lutnick's Dec 17 Senate testimony produced no new China chip curbs and no charges against Jensen Huang, sending NVDA +11.75% to $137.77 and the SOX up ~15% across Wed–Thu, its biggest two-day gain since November 2002; Oracle's Dec 14 print delivered OCI revenue +146% to $10.0bn and ~$42bn of new hyperscaler contracts, answering the project-finance question that had pushed high-yield OAS to 391bp on Dec 15, the widest since April 2025, before it tightened back to 371bp. Nothing in the policy path improved: November core PPI ran +0.4% m/m against +0.2% consensus, jobless claims fell to 181k with a 57-year-low four-week average, the 10-year rose +10bp to 4.98%, and the dollar logged an eighth straight weekly gain, its longest streak since 2023. And the rally was narrow — equal-weight +1.48% against cap-weight +3.33%, Russell 2000 +1.55%, and three sectors red on the week. Oil reversed almost all of the prior week's collapse, WTI +5.25% to $81.25 on at least eight tankers struck near Hormuz in 24 hours, yet gold fell for a second week.",
         "regime": {
           "tone": "mixed",
           "label": "Risk-on in price, unconfirmed in structure",
-          "evidence": "For risk-on: S&P +3.33%, Nasdaq +5.51%, SOX +11.2%, 80% of constituents advancing Friday with all 11 sectors green, and HY OAS retracing from a 391bp post-April-2025 wide. Against: members above their 200-day fell to 50.10% from 53.31%; SPY closed 727.39 versus a 735.88 200-day; the index is still −6.62% from the Oct 6 record and −0.59% for December; an eighth straight weekly dollar gain to 106.45 and a 4.98% 10-year are tightening financial conditions, not easing them; and bitcoin is tracking its worst fourth quarter. The 10Y rose 10bp into a 3.33% equity rally — this was positioning, not liquidity. Leadership was concentrated in the most-shorted complex with no defensive participation, mirroring the prior week's absence of defensive shelter."
+          "evidence": "For risk-on: S&P +3.33%, Nasdaq +5.51%, XLK +7.82%, VIX −25.2% to 17.39, 80% of constituents advancing Friday, HY OAS retracing from a 391bp post-April-2025 wide to 371bp, and both indices back above their 50-week averages. Against: equal-weight gained just +1.48% versus cap-weight's +3.33% — a ~185bp gap favouring the largest names that reverses the year's pattern (RSP +8.29% vs SPY +0.98% YTD through Dec 15) — while the Russell 2000 managed only +1.55% and three sectors closed red (Staples −0.16%, Health Care −0.79%, Materials −1.81%). The Money Flow Breadth Ratio ended at 45%, flat versus 45% the prior week against an 80% peak 18 weeks earlier; Schwab put members above their 200-day at 50.10% from 53.31%. SPY finished below its 200-day, the Nasdaq Composite remains ~10% off its record, and the S&P is still −6.62% from Oct 6. The 10Y rose 10bp into a 3.33% equity rally — positioning, not liquidity — and strategists attributed the fast \"W bottom\" to deleveraging by large investors rather than fundamentals."
         },
         "stats": [
           {
@@ -27,14 +27,14 @@
             "dir": "up"
           },
           {
-            "label": "Nasdaq Comp",
-            "value": "+5.51%",
+            "label": "Equal-weight",
+            "value": "+1.48%",
             "dir": "up"
           },
           {
-            "label": "SOX (semis)",
-            "value": "+11.2%",
-            "dir": "up"
+            "label": "VIX",
+            "value": "17.39 (−25.2%)",
+            "dir": "down"
           },
           {
             "label": "WTI crude",
@@ -48,7 +48,7 @@
           },
           {
             "label": "Gold",
-            "value": "~$3,660 (−2.0%)",
+            "value": "~−2.0%",
             "dir": "down"
           }
         ],
@@ -58,16 +58,16 @@
             "title": "Lutnick testimony clears the chip overhang; oversold reversal",
             "score": 37.5,
             "assets": "Equities·Semis·Vol",
-            "reaction": "S&P +3.19% Dec 17; NVDA +10–12%; SOX +11.2% wk",
-            "detail": "Commerce Secretary Howard Lutnick testified to Senate Banking on Nvidia's China sales, said it was \"unlikely\" the chips flowed directly to China, vowed no charges against Jensen Huang — and imposed no new restrictions. Nvidia had shed ~$2.79tn from its October peak into the hearing, so the absence of escalation was the catalyst: the Nasdaq 100 rose 4.4% and added ~$1.5tn in a single session."
+            "reaction": "S&P +3.19% Dec 17; NVDA +11.75%; VIX −25.2% wk",
+            "detail": "Lutnick testified to Senate Banking on Nvidia's China exports, blamed a multi-agency process for the Megaspeed diversion and said DOJ will indict — but imposed no new restrictions, days after senators sought revocation of Nvidia's China licences. All 11 sectors rose for a second straight day, the first back-to-back sweep since September 2024, and the SOX gained ~15% across Wed–Thu, its biggest two-day advance since November 2002."
           },
           {
             "rank": 2,
             "title": "Oracle Q2: a funding model for AI capex",
             "score": 30.0,
             "assets": "Equities·Credit·Semis",
-            "reaction": "ORCL +~22–24%; HY spreads retrace off a 391bp wide",
-            "detail": "Against FY27 capex guided to $90–95bn and a ~$664bn backlog, Oracle detailed how customers and suppliers would help fund its AI compute buildout — directly answering the question that cracked credit a week earlier when Nscale paused Anthropic's 460MW Monarch campus. The stock rose ~22% over the three sessions after the print, a re-rating on disclosure rather than on the quarter."
+            "reaction": "ORCL +~10% Dec 15, ~+17% cumulative; HY OAS 391→371bp",
+            "detail": "Revenue of $22.1bn (+38% y/y) with cloud infrastructure +146% to $10.0bn, adjusted EPS $2.04 and ~$42bn of new hyperscaler contracts — against free cash flow of −$24.4bn, a BBB− rating one notch above junk and a $92.27 52-week low days earlier. Credit is where it registered: high-yield OAS ran 385→391→389→371bp across the week."
           },
           {
             "rank": 3,
@@ -75,34 +75,34 @@
             "score": 25.0,
             "assets": "Energy·Commod·Eq",
             "reaction": "WTI +5.25% to $81.25; Brent +6.18% to $90.01",
-            "detail": "CNBC and The National reported at least eight tankers struck in 24 hours near Hormuz, with drone strikes also hitting tankers near Basra; the IMO had logged 160 confirmed regional incidents by Dec 14. Oil posted its biggest weekly gain in two months, reversing nearly all of the prior week's −7.16%, and the IEA cut its 2027 surplus forecast from 3.8 to 2.5 mb/d."
+            "detail": "Reuters reported at least eight tankers struck in 24 hours, with the IRGC claiming four ablaze in the strait and declaring a \"new phase of management\"; the IMO has logged 167 confirmed regional incidents since March. Oil posted its biggest weekly gain in two months and the IEA cut its 2027 surplus forecast from 3.8 to 2.5 mb/d, though Verisk notes over half of recent attacks fell outside the strait."
           },
           {
             "rank": 4,
             "title": "Central-bank triple-header: ECB hikes, BoE holds, BOJ to a 31-year high",
             "score": 21.0,
             "assets": "Rates·FX·Global Eq",
-            "reaction": "DXY 106.45 (8th wk up); USD/JPY ~161.15 despite the BOJ hike",
-            "detail": "The ECB raised rates 25bp to a 2.75% deposit rate (third hike of 2026) while the Bank of England surprised with a 5–4 hold at 4.00% against consensus for a hike, and the BOJ lifted its policy rate to 1.50%, a 31-year high, on a 7–2 vote. The yen still weakened during Ueda's press conference — a pure rate-differential outcome against a Fed at 4.00–4.25%."
+            "reaction": "DXY ~106.4, 8th wk up; yen fades back above 161 post-hike",
+            "detail": "The ECB raised its deposit rate 25bp to 2.75% (third hike of 2026) while the Bank of England surprised with a 5–4 hold at 4.00% against ~80% hike pricing, and the BOJ lifted its call rate to 1.50%, the highest since 1995, on a 7–2 vote. The yen rose as much as 0.4% to 160.92 then faded through Ueda's press conference — a pure rate-differential outcome against a Fed at 4.00–4.25%."
           },
           {
             "rank": 5,
-            "title": "November core PPI runs hot; S&P posts lowest close since April",
+            "title": "Core PPI runs hot; S&P posts lowest close since April",
             "score": 17.5,
             "assets": "Equities·Rates·Gold",
-            "reaction": "S&P −1.30% to 6,893.46; Jan hike odds to ~85%",
-            "detail": "Core PPI rose 0.4% m/m against 0.2% consensus (4.9% y/y vs 5.1% expected) even as headline fell 0.1%, with gasoline −15.6% flattering the headline and electronic components +12.3% m/m signalling AI cost pressure. All 11 sectors fell, decliners beat advancers ~426 to 77, and the index confirmed a −11.8% correction from its October peak."
+            "reaction": "S&P −1.30% to 6,893.46; claims 181k, a 57-year-low 4wk average",
+            "detail": "Core PPI rose 0.4% m/m against 0.2% consensus (4.9% y/y) even as headline fell 0.1%, with gasoline −15.6% flattering the headline while electronic components rose 12.3% m/m. All 11 sectors fell, decliners beat advancers ~426 to 77, and the index confirmed a −11.84% correction; claims at 181k against 194k consensus removed the growth offset."
           }
         ],
         "catalysts": [
-          "November PCE + final Q3 GDP · Wed Dec 23 (last PCE before the January FOMC; cons. 3.7% headline, core 3.3%)",
-          "Anthropic joins the Nasdaq 100 · late December, after topping a $2tn valuation",
-          "December CPI · Jan 13",
-          "FOMC · Jan 27, with a hike ~79–85% priced"
+          "November PCE + final Q3 GDP · Wed Dec 23 — the last PCE before the January FOMC (Cleveland Fed nowcast: core +0.25% m/m / 3.36% y/y)",
+          "Nasdaq-100 reconstitution · effective Mon Dec 21 — Anthropic enters; JPMorgan estimates ~$18.7bn of passive buying",
+          "PBOC loan prime rate fixing · Mon Dec 21 — a 19th straight hold expected",
+          "December CPI · Jan 13 and FOMC · Jan 27, which also revisits dot-plot communication"
         ],
         "risks": [
           {
-            "label": "Core PCE prints above 0.2% on Dec 23",
+            "label": "Core PCE prints above 0.2% on Dec 23 into holiday liquidity",
             "prob": "35%",
             "impact": "Major"
           },
